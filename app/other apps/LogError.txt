@@ -1,0 +1,9 @@
+10/11/2021  - 1:33:33 AM --- New session.....................................................
+10/11/2021  - 1:33:33 AM --- Could not initiate tracing --- in Project1.Module1.connect /  100
+10/11/2021  - 1:33:34 AM --- 'D:\Users\kids\Documents\MyProjects\lending  v2\other apps\DB\JCashdb.mdb' is not a valid path.  Make sure that the path name is spelled correctly and that you are connected to the server on which the file resides. --- in Project1.Module1.connect /  106
+10/11/2021  - 1:33:34 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Project1.Module1.Customer /  110
+10/11/2021  - 1:33:35 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Project1.Module1.Customer /  116
+10/11/2021  - 1:33:35 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Project1.Module1.Loan /  110
+10/11/2021  - 1:33:35 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Project1.Module1.Loan /  116
+10/11/2021  - 1:33:36 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Project1.Module1.payment /  110
+10/11/2021  - 1:33:36 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Project1.Module1.payment /  116

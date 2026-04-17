@@ -1,0 +1,11 @@
+# Local database files
+*.mdb
+
+# Archive exports and backups
+*.7z
+*.tar
+*.zip
+*.rar
+
+# Local diagnostics
+gcm-diagnose.log

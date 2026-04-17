@@ -1,0 +1,786 @@
+8/19/2023  - 10:47:22 PM --- New session.....................................................
+8/19/2023  - 10:47:22 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  100
+8/19/2023  - 10:47:24 PM --- Operation is not allowed when the object is closed. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  102
+8/19/2023  - 10:47:28 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  100
+8/19/2023  - 10:47:30 PM --- Operation is not allowed when the object is closed. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  102
+8/20/2023  - 12:14:08 AM --- New session.....................................................
+8/20/2023  - 12:14:08 AM --- Method 'ReportSource' of object 'ICrystalReportViewer11' failed --- in LendingClientV2.rep_CollectionSheet.RunReport /  110
+8/20/2023  - 12:14:09 AM --- The control is busy downloading data. --- in LendingClientV2.rep_CollectionSheet.RunReport /  112
+8/20/2023  - 12:43:55 AM --- New session.....................................................
+8/20/2023  - 12:43:55 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.txtInterestRate_Change /  100
+8/20/2023  - 12:44:04 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  116
+8/20/2023  - 12:44:41 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.txtLifeInsurance_Change /  104
+8/20/2023  - 12:44:56 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  134
+8/20/2023  - 12:44:59 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  154
+8/20/2023  - 12:45:01 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  134
+8/20/2023  - 12:45:02 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  154
+8/20/2023  - 12:45:04 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  134
+8/20/2023  - 12:45:11 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  154
+8/20/2023  - 12:45:14 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  134
+8/20/2023  - 12:45:16 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  154
+8/20/2023  - 9:38:15 AM --- New session.....................................................
+8/20/2023  - 9:38:15 AM --- Invalid directory.
+Details: error --- in LendingClientV2.rep_cpr.pASScODE4SOA /  102
+8/20/2023  - 9:38:21 AM --- Subscript out of range --- in LendingClientV2.rep_cpr.pASScODE4SOA /  104
+8/20/2023  - 9:38:22 AM --- Subscript out of range --- in LendingClientV2.rep_cpr.pASScODE4SOA /  106
+8/20/2023  - 9:38:23 AM --- This field name is not known. --- in LendingClientV2.rep_cpr.pASScODE4SOA /  124
+8/20/2023  - 9:40:35 AM --- New session.....................................................
+8/20/2023  - 9:40:35 AM --- Invalid directory.
+Details: error --- in LendingClientV2.rep_CollectionSheet.RunReport /  104
+8/20/2023  - 9:40:37 AM --- Subscript out of range --- in LendingClientV2.rep_CollectionSheet.RunReport /  106
+8/20/2023  - 9:40:39 AM --- Subscript out of range --- in LendingClientV2.rep_CollectionSheet.RunReport /  108
+8/20/2023  - 9:40:40 AM --- This field name is not known. --- in LendingClientV2.rep_CollectionSheet.RunReport /  150
+8/20/2023  - 9:57:43 AM --- Invalid directory.
+Details: error --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Loan.cmdGenerateDisclosure_Click /  9108
+8/20/2023  - 10:12:36 AM --- New session.....................................................
+8/20/2023  - 10:12:36 AM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  100
+8/20/2023  - 10:12:38 AM --- Operation is not allowed when the object is closed. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  102
+8/20/2023  - 10:15:21 AM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.txtInterestRate_Change /  100
+8/21/2023  - 4:36:37 PM --- New session.....................................................
+8/21/2023  - 4:36:37 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  100
+8/21/2023  - 4:36:38 PM --- Operation is not allowed when the object is closed. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  102
+8/21/2023  - 4:45:58 PM --- New session.....................................................
+8/21/2023  - 4:45:58 PM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.txtInterestRate_Change /  100
+8/21/2023  - 4:46:40 PM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.txtLifeInsurance_Change /  106
+8/21/2023  - 4:47:36 PM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  134
+8/21/2023  - 4:48:35 PM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.SumCharges /  154
+8/21/2023  - 4:53:14 PM --- Control array element '1' doesn't exist --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  116
+8/21/2023  - 4:55:31 PM --- Type mismatch --- in LendingClientV2.frm_Loan.btnAdd_Click /  410
+8/21/2023  - 4:56:17 PM --- Type mismatch --- in LendingClientV2.frm_Loan.btnAdd_Click /  410
+8/21/2023  - 4:58:47 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in LendingClientV2.frm_payment.RegularLoanDataDisplay--->//3350 /  106
+8/21/2023  - 9:24:30 PM --- New session.....................................................
+8/21/2023  - 9:24:30 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.GetAmortizationDate /  148
+8/21/2023  - 10:44:24 PM --- New session.....................................................
+8/21/2023  - 10:44:24 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClient.frm_payment.btnAddpayment_Click ----->/ 34062/ 3355 /  206
+8/21/2023  - 10:49:26 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClient.frm_payment.btnAddpayment_Click ----->/ 34062/ 3355 /  264
+8/21/2023  - 11:38:05 PM --- New session.....................................................
+8/21/2023  - 11:38:05 PM --- Invalid use of Null --- in LendingClientV2.frm_PaymentReverse.btnReverse_Click /  124
+8/22/2023  - 12:09:12 AM --- New session.....................................................
+8/22/2023  - 12:09:12 AM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_payment.cmdSOAStatement_Click--->//3366 /  108
+8/22/2023  - 12:29:46 AM --- New session.....................................................
+8/22/2023  - 12:29:46 AM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  100
+8/22/2023  - 12:29:47 AM --- Operation is not allowed when the object is closed. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  102
+8/22/2023  - 2:44:11 AM --- New session.....................................................
+8/22/2023  - 2:44:11 AM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_payment.cmdSOAStatement_Click--->/34064/128 /  108
+8/22/2023  - 3:27:09 AM --- New session.....................................................
+8/22/2023  - 3:27:09 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/22/2023  - 3:27:15 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+8/22/2023  - 3:27:15 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+8/22/2023  - 3:30:47 AM --- New session.....................................................
+8/22/2023  - 3:30:47 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/22/2023  - 3:31:29 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+8/22/2023  - 3:31:31 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+8/22/2023  - 3:31:51 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/22/2023  - 3:31:53 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+8/22/2023  - 3:31:53 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+8/22/2023  - 3:32:12 AM --- New session.....................................................
+8/22/2023  - 3:32:12 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/22/2023  - 3:35:12 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+8/22/2023  - 3:35:14 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+8/22/2023  - 4:06:58 AM --- New session.....................................................
+8/22/2023  - 4:06:58 AM --- Syntax error (missing operator) in query expression 'Code = 128 and Status = 'Good' and TotalAmortization > 0 and loantype = <> 2'. --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  102
+8/22/2023  - 4:09:17 AM --- Syntax error (missing operator) in query expression 'Code = 128 and Status = 'Good' and TotalAmortization > 0 and loantype = <> 2'. --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  102
+8/22/2023  - 4:09:54 AM --- Syntax error (missing operator) in query expression 'Code = 128 and Status = 'Good' and TotalAmortization > 0 and loantype = <> 2'. --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  102
+8/22/2023  - 4:09:56 AM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  106
+8/22/2023  - 4:11:19 AM --- Syntax error (missing operator) in query expression 'Code = 128 and Status = 'Good' and TotalAmortization > 0 and loantype = <> 2'. --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  102
+8/22/2023  - 8:50:49 PM --- New session.....................................................
+8/22/2023  - 8:50:49 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/22/2023  - 8:50:59 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+8/22/2023  - 8:51:00 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+8/22/2023  - 8:54:08 PM --- New session.....................................................
+8/22/2023  - 8:54:08 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:10 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:11 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:11 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:11 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:12 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:12 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:12 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:12 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:12 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:12 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:12 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:12 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:12 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:13 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:13 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:13 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:13 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:13 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:13 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:13 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:13 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:14 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:14 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:14 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:14 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:14 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:14 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:15 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:15 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:15 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:15 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:15 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:15 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:15 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:15 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:15 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:15 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:15 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:16 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:16 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:16 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:16 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:16 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:16 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:16 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:16 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:16 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:16 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:16 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:17 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:17 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:17 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:17 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:17 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:17 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:17 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:17 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:17 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:18 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:19 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+8/22/2023  - 8:54:19 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  142
+8/22/2023  - 8:54:19 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  116
+8/22/2023  - 8:54:19 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  130
+8/22/2023  - 8:54:19 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  132
+8/22/2023  - 8:54:19 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.mdlCreditScore.MarkPastdueLoans /  134
+9/15/2023  - 8:13:53 AM --- New session.....................................................
+9/15/2023  - 8:13:53 AM --- Disk or network error. --- in LendingClientV2.frm_Loan.CheckNumberOfLoansAndCountTypes /  102
+10/10/2023  - 7:52:59 PM --- New session.....................................................
+10/10/2023  - 7:52:59 PM --- The ) is missing. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.rep_LoanType.PrintReport /  112
+3/17/2024  - 10:35:58 PM --- New session.....................................................
+3/17/2024  - 10:35:58 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/17/2024  - 10:36:02 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/17/2024  - 10:36:16 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/17/2024  - 10:36:17 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/17/2024  - 10:36:18 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/17/2024  - 10:36:18 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/17/2024  - 10:36:19 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/17/2024  - 10:36:21 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/17/2024  - 10:36:22 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/17/2024  - 10:36:22 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/17/2024  - 10:39:12 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/17/2024  - 10:39:14 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/30/2024  - 8:58:03 AM --- New session.....................................................
+3/30/2024  - 8:58:03 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/30/2024  - 8:58:10 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/30/2024  - 8:58:16 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/30/2024  - 8:58:22 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/30/2024  - 8:58:23 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/30/2024  - 8:58:23 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/30/2024  - 8:58:24 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/30/2024  - 8:58:25 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/30/2024  - 8:58:27 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/30/2024  - 8:58:27 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+3/30/2024  - 10:36:25 PM --- New session.....................................................
+3/30/2024  - 10:36:25 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+3/30/2024  - 10:36:31 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+4/11/2024  - 9:26:51 AM --- New session.....................................................
+4/11/2024  - 9:26:51 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+4/11/2024  - 9:26:53 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+4/11/2024  - 4:45:40 PM --- New session.....................................................
+4/11/2024  - 4:45:40 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+4/11/2024  - 4:45:42 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+4/11/2024  - 4:45:54 PM --- New session.....................................................
+4/11/2024  - 4:45:54 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+4/11/2024  - 4:45:56 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+4/11/2024  - 5:01:21 PM --- New session.....................................................
+4/11/2024  - 5:01:21 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+4/11/2024  - 5:01:23 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+4/11/2024  - 5:01:24 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+4/11/2024  - 5:01:30 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frmLogin.btnLogin_Click /  112
+4/11/2024  - 5:01:31 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  114
+4/11/2024  - 5:01:42 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  116
+4/11/2024  - 5:01:44 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  118
+4/11/2024  - 5:01:45 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  120
+4/11/2024  - 5:01:46 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  110
+4/11/2024  - 5:01:48 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  116
+4/11/2024  - 5:01:48 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+4/11/2024  - 5:01:48 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  116
+4/11/2024  - 5:01:48 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  122
+4/11/2024  - 5:01:49 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+4/11/2024  - 5:01:49 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  112
+4/11/2024  - 5:01:50 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+4/11/2024  - 5:01:50 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+4/11/2024  - 5:01:50 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  132
+4/11/2024  - 5:01:50 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  138
+4/11/2024  - 5:01:50 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  140
+4/11/2024  - 5:01:50 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  152
+4/11/2024  - 5:01:50 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  158
+4/11/2024  - 5:01:50 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  160
+4/11/2024  - 5:01:50 PM --- Overflow --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  162
+4/11/2024  - 5:01:51 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  110
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  116
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  110
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  116
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  110
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  116
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  110
+4/11/2024  - 5:01:51 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  116
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  110
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  116
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  110
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  116
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  128
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  134
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  146
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  152
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  164
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  170
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  182
+4/11/2024  - 5:01:52 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  188
+4/11/2024  - 5:01:53 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:01:53 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+4/11/2024  - 5:02:35 PM --- New session.....................................................
+4/11/2024  - 5:02:35 PM --- Unrecognized database format '\\serverpc\lendingv2Melan\DB\jcashdb.mdb'. --- in LendingClientV2.frmLogin.Form_Load /  100
+4/11/2024  - 5:04:56 PM --- New session.....................................................
+4/11/2024  - 5:04:56 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+4/11/2024  - 5:04:58 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+4/11/2024  - 5:04:59 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+4/11/2024  - 5:05:00 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+4/11/2024  - 5:05:00 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+4/11/2024  - 5:12:16 PM --- New session.....................................................
+4/11/2024  - 5:12:16 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+4/11/2024  - 5:17:27 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+4/11/2024  - 5:17:28 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+4/27/2024  - 12:06:26 PM --- New session.....................................................
+4/27/2024  - 12:06:26 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:26 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:26 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:26 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:27 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:28 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:29 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:29 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:29 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:29 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:29 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:30 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:32 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:33 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:34 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:35 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:36 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+4/27/2024  - 12:06:37 PM --- Invalid procedure call or argument --- in LendingClientV2.frm_Customer.txtRemarks_KeyPress /  102
+5/2/2024  - 3:12:55 PM --- New session.....................................................
+5/2/2024  - 3:12:55 PM --- Record(s) cannot be read; no read permission on 'tblUser'. --- in LendingClientV2.frmLogin.btnLogin_Click /  112
+5/2/2024  - 3:12:56 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  114
+5/2/2024  - 3:12:57 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  116
+5/2/2024  - 3:12:58 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  118
+5/2/2024  - 3:12:59 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  120
+5/2/2024  - 3:12:59 PM --- Record(s) cannot be read; no read permission on 'tblUser'. --- in LendingClientV2.DBsetup.Login /  116
+5/2/2024  - 3:13:00 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.CU_Click /  106
+5/2/2024  - 3:13:00 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  124
+5/2/2024  - 3:13:05 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.CU_Click /  106
+7/14/2024  - 6:18:29 PM --- New session.....................................................
+7/14/2024  - 6:18:29 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+7/14/2024  - 6:19:14 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+8/9/2024  - 6:31:56 PM --- New session.....................................................
+8/9/2024  - 6:31:56 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/9/2024  - 6:32:01 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+8/9/2024  - 6:32:01 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+8/9/2024  - 6:32:06 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frmLogin.btnLogin_Click /  112
+8/9/2024  - 6:32:08 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  114
+8/9/2024  - 6:32:09 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  116
+8/9/2024  - 6:32:09 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  118
+8/9/2024  - 6:32:10 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  120
+8/9/2024  - 6:32:10 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  110
+8/9/2024  - 6:32:10 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  116
+8/9/2024  - 6:32:10 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/9/2024  - 6:32:11 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  116
+8/9/2024  - 6:32:11 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  122
+8/9/2024  - 6:32:11 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/9/2024  - 6:32:11 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  112
+8/9/2024  - 6:32:11 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+8/9/2024  - 6:32:12 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+8/9/2024  - 6:32:12 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  132
+8/9/2024  - 6:32:12 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  138
+8/9/2024  - 6:32:13 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  140
+8/9/2024  - 6:32:13 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  152
+8/9/2024  - 6:32:13 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  158
+8/9/2024  - 6:32:13 PM --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  160
+8/9/2024  - 6:32:13 PM --- Overflow --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  162
+8/9/2024  - 6:32:13 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+8/9/2024  - 6:32:13 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  110
+8/9/2024  - 6:32:13 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  116
+8/9/2024  - 6:32:13 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  110
+8/9/2024  - 6:32:13 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  116
+8/9/2024  - 6:32:13 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  110
+8/9/2024  - 6:32:14 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  116
+8/9/2024  - 6:32:14 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  110
+8/9/2024  - 6:32:14 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  116
+8/9/2024  - 6:32:14 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  110
+8/9/2024  - 6:32:14 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  116
+8/9/2024  - 6:32:14 PM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  110
+9/20/2024  - 10:30:17 PM --- New session.....................................................
+9/20/2024  - 10:30:17 PM --- Either BOF or EOF is True, or the current record has been deleted. Requested operation requires a current record. --- in LendingClientV2.frm_Customer.cmdStatementOf_Click /  102
+9/20/2024  - 10:30:19 PM --- Type mismatch --- in LendingClientV2.frm_Customer.cmdStatementOf_Click /  108
+9/23/2024  - 11:07:37 PM --- New session.....................................................
+9/23/2024  - 11:07:37 PM --- Invalid property value --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  1080
+9/23/2024  - 11:08:09 PM --- Invalid property value --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  1080
+9/23/2024  - 11:10:21 PM --- Object required --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  108
+9/23/2024  - 11:10:39 PM --- Invalid property value --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  108
+9/23/2024  - 11:35:25 PM --- New session.....................................................
+9/23/2024  - 11:35:25 PM --- Invalid property value --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  1080
+9/23/2024  - 11:35:28 PM --- Invalid property value --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  1080
+9/23/2024  - 11:36:09 PM --- Invalid property value --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  1080
+9/23/2024  - 11:47:29 PM --- New session.....................................................
+9/23/2024  - 11:47:29 PM --- Invalid property value --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  1080
+9/30/2024  - 1:11:53 PM --- New session.....................................................
+9/30/2024  - 1:11:53 PM --- The table 'tblCustomer' is already opened exclusively by another user, or it is already open through the user interface and cannot be manipulated programmatically. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+9/30/2024  - 1:12:03 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+10/1/2024  - 5:57:14 PM --- New session.....................................................
+10/1/2024  - 5:57:14 PM --- The table 'tblCustomer' is already opened exclusively by another user, or it is already open through the user interface and cannot be manipulated programmatically. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+10/1/2024  - 5:57:19 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+10/1/2024  - 8:29:40 PM --- New session.....................................................
+10/1/2024  - 8:29:40 PM --- The table 'tblCustomer' is already opened exclusively by another user, or it is already open through the user interface and cannot be manipulated programmatically. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+10/1/2024  - 8:29:51 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+10/1/2024  - 8:35:47 PM --- Invalid use of Null --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/1/2024  - 8:36:16 PM --- Invalid use of Null --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/1/2024  - 8:39:02 PM --- 'Text' property is read-only --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/1/2024  - 8:39:05 PM --- 'Text' property is read-only --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/1/2024  - 8:44:15 PM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  184
+10/1/2024  - 8:44:43 PM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  184
+10/1/2024  - 9:32:20 PM --- New session.....................................................
+10/1/2024  - 9:32:20 PM --- Data type mismatch in criteria expression. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/2/2024  - 9:51:50 AM --- New session.....................................................
+10/2/2024  - 9:51:50 AM --- The table 'tblCustomer' is already opened exclusively by another user, or it is already open through the user interface and cannot be manipulated programmatically. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+10/2/2024  - 9:52:40 AM --- Operation is not allowed when the object is closed. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+10/2/2024  - 9:52:43 AM --- Invalid use of Null --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/2/2024  - 10:08:40 AM --- New session.....................................................
+10/2/2024  - 10:08:40 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  184
+10/2/2024  - 11:50:04 AM --- New session.....................................................
+10/2/2024  - 11:50:04 AM --- Invalid use of Null --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/2/2024  - 12:51:51 PM --- New session.....................................................
+10/2/2024  - 12:51:51 PM --- The table 'tblCustomer' is already opened exclusively by another user, or it is already open through the user interface and cannot be manipulated programmatically. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+10/2/2024  - 12:52:02 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+10/2/2024  - 1:42:17 PM --- New session.....................................................
+10/2/2024  - 1:42:17 PM --- The table 'tblCustomer' is already opened exclusively by another user, or it is already open through the user interface and cannot be manipulated programmatically. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+10/2/2024  - 1:42:24 PM --- Operation is not allowed when the object is closed. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+10/2/2024  - 2:10:37 PM --- New session.....................................................
+10/2/2024  - 2:10:37 PM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnAdd_Click /  102
+10/2/2024  - 2:33:35 PM --- New session.....................................................
+10/2/2024  - 2:33:35 PM --- Multiple-step operation generated errors. Check each status value. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/2/2024  - 7:06:37 PM --- New session.....................................................
+10/2/2024  - 7:06:37 PM --- Multiple-step operation generated errors. Check each status value. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/2/2024  - 7:08:09 PM --- Multiple-step operation generated errors. Check each status value. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/2/2024  - 7:42:18 PM --- New session.....................................................
+10/2/2024  - 7:42:18 PM --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/2/2024  - 7:58:34 PM --- New session.....................................................
+10/2/2024  - 7:58:34 PM --- The table 'tblCustomer' is already opened exclusively by another user, or it is already open through the user interface and cannot be manipulated programmatically. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  198
+10/2/2024  - 7:58:56 PM --- Operation is not allowed in this context. --- in LendingClientV2.frm_Customer.txtsearch_Change /  100
+10/2/2024  - 7:58:58 PM --- Operation is not allowed when the object is open. --- in LendingClientV2.frm_Customer.txtsearch_Change /  102
+10/2/2024  - 7:59:04 PM --- Operation is not allowed in this context. --- in LendingClientV2.frm_Customer.txtsearch_Change /  100
+10/2/2024  - 8:00:37 PM --- Operation is not allowed when the object is open. --- in LendingClientV2.frm_Customer.txtsearch_Change /  102
+10/2/2024  - 8:11:30 PM --- New session.....................................................
+10/2/2024  - 8:11:30 PM --- Invalid use of Null --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/2/2024  - 8:14:40 PM --- Invalid use of Null --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/2/2024  - 8:15:33 PM --- Invalid use of Null --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.DataGrid1_RowColChange /  0
+10/2/2024  - 11:53:52 PM --- New session.....................................................
+10/2/2024  - 11:53:52 PM --- Multiple-step operation generated errors. Check each status value. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnAdd_Click /  192
+10/3/2024  - 9:48:53 AM --- New session.....................................................
+10/3/2024  - 9:48:53 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:31:05 AM --- New session.....................................................
+10/3/2024  - 10:31:05 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:33:52 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:34:22 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:36:09 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:36:37 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:37:16 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:38:01 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:38:13 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 10:38:38 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 11:38:13 AM --- New session.....................................................
+10/3/2024  - 11:38:13 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 11:40:33 AM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/3/2024  - 12:09:43 PM --- New session.....................................................
+10/3/2024  - 12:09:43 PM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnAdd_Click /  192
+10/3/2024  - 12:34:08 PM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnAdd_Click /  192
+10/3/2024  - 12:34:54 PM --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnAdd_Click /  192
+10/17/2024  - 10:35:38 AM --- New session.....................................................
+10/17/2024  - 10:35:38 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2024  - 10:35:48 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+10/17/2024  - 10:35:49 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+10/17/2024  - 10:42:39 AM --- New session.....................................................
+10/17/2024  - 10:42:39 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2024  - 10:43:29 AM --- New session.....................................................
+10/17/2024  - 10:43:29 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2024  - 11:12:39 AM --- New session.....................................................
+10/17/2024  - 11:12:39 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2024  - 11:12:44 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 11:12:46 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 11:12:47 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+10/17/2024  - 11:12:48 AM --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+10/17/2024  - 1:57:35 PM --- New session.....................................................
+10/17/2024  - 1:57:35 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 1:57:42 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 1:57:51 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 1:57:52 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 1:57:53 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 1:57:53 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 1:57:57 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 1:57:57 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 1:58:02 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 1:58:04 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 2:33:36 PM --- New session.....................................................
+10/17/2024  - 2:33:36 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 2:33:38 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 4:54:43 PM --- New session.....................................................
+10/17/2024  - 4:54:43 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 4:54:45 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 4:55:06 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 4:55:08 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 4:55:09 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 4:55:11 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 4:55:16 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 4:55:16 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 4:55:19 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+10/17/2024  - 4:55:21 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+10/17/2024  - 4:56:04 PM --- New session.....................................................
+10/17/2024  - 4:56:04 PM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+5/2/2025  - 5:27:30 AM --- New session.....................................................
+5/2/2025  - 5:27:30 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+5/2/2025  - 5:27:32 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+5/2/2025  - 5:27:41 AM --- New session.....................................................
+5/2/2025  - 5:27:41 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  110
+5/2/2025  - 5:27:53 AM --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  112
+07/23/2025  - 1:36:04 pm --- New session.....................................................
+07/23/2025  - 1:36:45 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  0
+08/07/2025  - 3:02:52 pm --- New session.....................................................
+08/07/2025  - 3:02:52 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/07/2025  - 3:02:54 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+08/07/2025  - 3:02:55 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+08/07/2025  - 3:05:57 pm --- New session.....................................................
+08/07/2025  - 3:05:57 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/07/2025  - 3:05:58 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+08/07/2025  - 3:05:58 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+08/07/2025  - 3:06:04 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frmLogin.btnLogin_Click /  112
+08/07/2025  - 3:06:06 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  114
+08/07/2025  - 3:06:06 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  116
+08/07/2025  - 3:06:07 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  118
+08/07/2025  - 3:06:07 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  120
+08/07/2025  - 3:06:07 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  110
+08/07/2025  - 3:06:07 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  116
+08/07/2025  - 3:06:08 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/07/2025  - 3:06:08 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  116
+08/07/2025  - 3:06:08 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  122
+08/07/2025  - 3:06:09 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/07/2025  - 3:06:09 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  112
+08/07/2025  - 3:06:09 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+08/07/2025  - 3:06:10 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+08/07/2025  - 3:06:10 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  132
+08/07/2025  - 3:06:10 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  138
+08/07/2025  - 3:06:10 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  140
+08/07/2025  - 3:06:12 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  152
+08/07/2025  - 3:06:13 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  158
+08/07/2025  - 3:06:13 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  160
+08/07/2025  - 3:06:13 pm --- Overflow --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  162
+08/07/2025  - 3:06:14 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/07/2025  - 3:06:15 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  110
+08/07/2025  - 3:06:16 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  116
+08/07/2025  - 3:06:17 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  110
+08/07/2025  - 3:06:18 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  116
+08/07/2025  - 3:06:18 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  110
+08/07/2025  - 3:06:18 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  116
+08/07/2025  - 3:06:18 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  110
+08/07/2025  - 3:06:18 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  116
+08/07/2025  - 3:06:19 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  110
+08/07/2025  - 3:06:19 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  116
+08/07/2025  - 3:06:19 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  110
+08/07/2025  - 3:06:19 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  116
+08/07/2025  - 3:06:19 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  128
+08/07/2025  - 3:06:20 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  134
+08/07/2025  - 3:06:20 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  146
+08/07/2025  - 3:06:20 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  152
+08/07/2025  - 3:06:20 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  164
+08/07/2025  - 3:06:20 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  170
+08/07/2025  - 3:06:20 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  182
+08/07/2025  - 3:06:21 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  188
+08/07/2025  - 3:06:23 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:26 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:26 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:32 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:32 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:32 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:32 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:32 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:33 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:33 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:33 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:33 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:34 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:34 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:34 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:34 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:34 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:34 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:35 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:35 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:35 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:35 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:35 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:35 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:36 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:36 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:37 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:37 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:37 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/07/2025  - 3:06:37 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+08/08/2025  - 2:30:22 pm --- New session.....................................................
+08/08/2025  - 2:30:22 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:30:24 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+08/08/2025  - 2:30:31 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+08/08/2025  - 2:30:36 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frmLogin.btnLogin_Click /  112
+08/08/2025  - 2:30:38 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  114
+08/08/2025  - 2:30:38 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  116
+08/08/2025  - 2:30:39 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  118
+08/08/2025  - 2:30:43 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  120
+08/08/2025  - 2:30:44 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  110
+08/08/2025  - 2:30:44 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  116
+08/08/2025  - 2:30:44 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:30:44 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  116
+08/08/2025  - 2:30:45 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  122
+08/08/2025  - 2:30:46 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:30:46 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  112
+08/08/2025  - 2:30:46 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+08/08/2025  - 2:30:46 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+08/08/2025  - 2:30:47 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  132
+08/08/2025  - 2:30:48 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  138
+08/08/2025  - 2:30:48 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  140
+08/08/2025  - 2:31:00 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  152
+08/08/2025  - 2:31:01 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  158
+08/08/2025  - 2:31:07 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  160
+08/08/2025  - 2:31:42 pm --- Overflow --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  162
+08/08/2025  - 2:31:43 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:31:43 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  110
+08/08/2025  - 2:31:44 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  116
+08/08/2025  - 2:31:44 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  110
+08/08/2025  - 2:31:45 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  116
+08/08/2025  - 2:31:46 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  110
+08/08/2025  - 2:31:46 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  116
+08/08/2025  - 2:31:46 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  110
+08/08/2025  - 2:31:46 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  116
+08/08/2025  - 2:31:47 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  110
+08/08/2025  - 2:31:47 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  116
+08/08/2025  - 2:31:47 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  110
+08/08/2025  - 2:33:55 pm --- New session.....................................................
+08/08/2025  - 2:33:55 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:33:57 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+08/08/2025  - 2:33:57 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+08/08/2025  - 2:34:04 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frmLogin.btnLogin_Click /  112
+08/08/2025  - 2:34:05 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  114
+08/08/2025  - 2:34:05 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  116
+08/08/2025  - 2:34:06 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  118
+08/08/2025  - 2:34:06 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  120
+08/08/2025  - 2:34:06 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  110
+08/08/2025  - 2:34:07 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  116
+08/08/2025  - 2:34:07 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:34:07 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  116
+08/08/2025  - 2:34:15 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  122
+08/08/2025  - 2:34:16 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:34:16 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  112
+08/08/2025  - 2:34:16 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  118
+08/08/2025  - 2:34:17 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  120
+08/08/2025  - 2:34:17 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  132
+08/08/2025  - 2:34:17 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  138
+08/08/2025  - 2:34:17 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  140
+08/08/2025  - 2:34:17 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  152
+08/08/2025  - 2:34:17 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  158
+08/08/2025  - 2:34:18 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  160
+08/08/2025  - 2:34:18 pm --- Overflow --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  162
+08/08/2025  - 2:34:18 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+08/08/2025  - 2:34:19 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  110
+08/08/2025  - 2:34:29 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Customer /  116
+08/08/2025  - 2:34:30 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  110
+08/08/2025  - 2:34:30 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Collector /  116
+08/08/2025  - 2:34:31 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  110
+08/08/2025  - 2:34:32 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.payment /  116
+08/08/2025  - 2:34:32 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  110
+08/08/2025  - 2:34:44 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Loan /  116
+08/08/2025  - 2:34:44 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  110
+08/08/2025  - 2:34:56 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollCode /  116
+08/08/2025  - 2:34:56 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  110
+08/08/2025  - 2:34:57 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  116
+08/08/2025  - 2:34:57 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  128
+08/08/2025  - 2:34:57 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  134
+08/08/2025  - 2:34:57 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  146
+08/08/2025  - 2:34:58 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  152
+08/08/2025  - 2:34:58 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  164
+08/08/2025  - 2:34:58 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  170
+08/08/2025  - 2:35:04 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  182
+08/08/2025  - 2:35:04 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.CollData /  188
+08/08/2025  - 2:35:13 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frm_Customer.addItems /  0
+08/08/2025  - 2:35:13 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frm_Customer.addItems /  0
+10/17/2025  - 1:25:40 pm --- New session.....................................................
+10/17/2025  - 1:25:40 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2025  - 1:25:41 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  110
+10/17/2025  - 1:25:42 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.User /  116
+10/17/2025  - 1:25:47 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.frmLogin.btnLogin_Click /  112
+10/17/2025  - 1:25:48 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  114
+10/17/2025  - 1:25:48 pm --- Item cannot be found in the collection corresponding to the requested name or ordinal. --- in LendingClientV2.frmLogin.btnLogin_Click /  116
+10/17/2025  - 1:25:49 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  118
+10/17/2025  - 1:25:50 pm --- Operation is not allowed when the object is closed. --- in LendingClientV2.frmLogin.btnLogin_Click /  120
+10/17/2025  - 1:25:50 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  110
+10/17/2025  - 1:25:51 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.DBsetup.Login /  116
+10/17/2025  - 1:25:51 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2025  - 1:25:56 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  116
+10/17/2025  - 1:25:56 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.MDIform1.MDIForm_Load /  122
+10/17/2025  - 1:25:58 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2025  - 1:26:04 pm --- The connection cannot be used to perform this operation. It is either closed or invalid in this context. --- in LendingClientV2.MDIForm1.ComputeNumberOfClients /  112
+10/17/2025  - 1:26:34 pm --- New session.....................................................
+10/17/2025  - 1:26:34 pm --- Call Teamwebplus / Brayan for support at (0915-891-8530) issue Logged --- in LendingClientV2.DBsetup.connect /  106
+10/17/2025  - 2:20:59 pm --- New session.....................................................
+10/17/2025  - 2:20:59 pm --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 2:23:31 pm --- Operation is not allowed in this context. --- in LendingClientV2.frm_Customer.txtsearch_Change /  100
+10/17/2025  - 2:23:32 pm --- Operation is not allowed when the object is open. --- in LendingClientV2.frm_Customer.txtsearch_Change /  102
+10/17/2025  - 2:23:41 pm --- Operation is not allowed in this context. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 2:23:48 pm --- Operation is not allowed when the object is open. --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 2:31:28 pm --- New session.....................................................
+10/17/2025  - 2:31:28 pm --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 2:46:52 pm --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 2:47:15 pm --- Invalid property array index --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 2:58:20 pm --- New session.....................................................
+10/17/2025  - 2:58:20 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 3:01:59 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 3:05:16 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 3:05:25 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 3:07:12 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 3:07:15 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 3:12:15 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0
+10/17/2025  - 3:16:29 pm --- New session.....................................................
+10/17/2025  - 3:16:29 pm --- Type mismatch --- in Please call brayan immediately 0915-891-8530 LendingClientV2.frm_Customer.btnEdit_Click /  0

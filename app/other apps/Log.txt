@@ -1,0 +1,9 @@
+10/11/2021 - 1:33:33 AM --- New session.....................................................
+10/11/2021 - 1:33:33 AM --- Entered connect
+10/11/2021 - 1:33:34 AM --- Exited connect
+10/11/2021 - 1:33:34 AM --- Entered Customer
+10/11/2021 - 1:33:35 AM --- Exited Customer
+10/11/2021 - 1:33:35 AM --- Entered Loan
+10/11/2021 - 1:33:35 AM --- Exited Loan
+10/11/2021 - 1:33:36 AM --- Entered payment
+10/11/2021 - 1:33:36 AM --- Exited payment
